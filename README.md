@@ -81,6 +81,7 @@ This is my attempt to consolidate useful sites and tools for learning programmin
 
 ## 🤖 Machine Learning & AI
 
+- [BotsTest](https://botstest.com/) — Free-to-browse learning routes and source-linked robotics models, datasets, and benchmarks for embodied AI.
 
 
 <div align="right"><sub><a href="#-table-of-contents">↑ back to top</a></sub></div>
